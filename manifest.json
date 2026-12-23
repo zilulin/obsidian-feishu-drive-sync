@@ -1,0 +1,10 @@
+{
+  "id": "feishu-drive-sync",
+  "name": "Feishu Drive Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Mirror and sync local PDFs and Markdown notes with a Feishu (Lark) Drive folder, with optional cleanup of all files in the target folder.",
+  "author": "zilulin",
+  "authorUrl": "https://github.com/zilulin",
+  "isDesktopOnly": true
+}
